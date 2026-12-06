@@ -1,8 +1,8 @@
 
-
+/* foodie hub css */
 /* ===== GLOBAL APP STYLING ===== */
 
- *{
+ /* *{
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -22,11 +22,11 @@ body {
     width: 100%;
     min-height: 100vh;
     overflow: hidden;
-}
+} */
 
 /* ===== POPULAR FOOD SECTION ===== */
 
- .popular-food {
+ /* .popular-food {
     padding: 60px 8%;
     text-align: center;
     background-color: #fffaf3;
@@ -43,20 +43,20 @@ body {
     font-size: 16px;
     color: #777777;
     margin-bottom: 35px;
-}
+} */
 
 /* ===== FOOD CARD GRID ===== */
 
- .food-container {
+ /* .food-container {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 25px;
     align-items: stretch;
-} 
+}  */
 
 /* ===== RESPONSIVE DESIGN ===== */
 
- @media (max-width: 1000px) {
+ /* @media (max-width: 1000px) {
     .food-container {
         grid-template-columns: repeat(2, 1fr);
     }
@@ -78,28 +78,28 @@ body {
     .popular-food {
         padding: 40px 6%;
     }
-} 
+}  */
 
 /* ===== GENERAL BUTTON STYLING ===== */
 
-button {
+/* button {
     font-family: inherit;
     transition: all 0.3s ease;
-} 
+}  */
 
 /* ===== IMAGE STYLING ===== */
 
-img {
+/* img {
     max-width: 100%;
     display: block;
-}
+} */
 
 /* ===== SELECTION COLOR ===== */
 
-::selection {
+/* ::selection {
     background-color: #f47b20;
     color: white;
-} 
+}  */
 
 
 
@@ -116,7 +116,7 @@ img {
 
 /* Trending Section  moive cards*/
 
-/* .trending-section {
+ .trending-section {
   background-color: black;
   padding: 40px 5%;
   color: white;
@@ -131,7 +131,7 @@ img {
 
 /* Movie Container - 4 Cards Per Row */
 
-/* .movie-wrapper {
+ .movie-wrapper {
   width: 100%;
 }
 
@@ -140,11 +140,11 @@ img {
   grid-template-columns: repeat(4, 180px);
   gap: 30px;
   justify-content: center;
-} */
+} 
 
 /* Movie Card */
 
-/* .movie-card {
+ .movie-card {
   position: relative;
   width: 180px;
   height: 255px;
@@ -157,17 +157,17 @@ img {
   height: 100%;
   object-fit: cover;
   border-radius: 9px;
-} */
+} 
 
 /* Hover Effect */
 
-/* .movie-card:hover {
+ .movie-card:hover {
   transform: scale(1.05);
-} */
+} 
 
 /* Movie Ranking Number */
 
-/* .movie-number {
+ .movie-number {
   position: absolute;
   left: -17px;
   bottom: 5px;
@@ -178,17 +178,17 @@ img {
   -webkit-text-stroke: 2px white;
   z-index: 2;
   pointer-events: none;
-} */
+} 
 
 /* Next Button */
 
-/* .next-button {
+.next-button {
   display: none;
-} */
+} 
 
 /* Responsive Design - Tablets */
 
-/* @media (max-width: 850px) {
+@media (max-width: 850px) {
   .movie-container {
     grid-template-columns: repeat(2, 155px);
     gap: 30px;
@@ -202,11 +202,11 @@ img {
   .movie-number {
     font-size: 85px;
   }
-} */
+} 
 
 /* Responsive Design - Mobile */
 
-/* @media (max-width: 480px) {
+@media (max-width: 480px) {
   .trending-section {
     padding: 30px 4%;
   }
@@ -224,4 +224,4 @@ img {
   .movie-number {
     font-size: 75px;
   }
-} */ 
+}  
