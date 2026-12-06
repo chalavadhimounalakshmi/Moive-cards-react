@@ -1,38 +1,227 @@
-.App {
-  text-align: center;
+
+
+/* ===== GLOBAL APP STYLING ===== */
+
+ *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+html {
+    scroll-behavior: smooth;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+body {
+    font-family: "Poppins", Arial, sans-serif;
+    background-color: #ffffff;
+    color: #30251f;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+.app {
+    width: 100%;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+/* ===== POPULAR FOOD SECTION ===== */
+
+ .popular-food {
+    padding: 60px 8%;
+    text-align: center;
+    background-color: #fffaf3;
+}
+
+.popular-food h2 {
+    font-size: 34px;
+    font-weight: 700;
+    color: #30251f;
+    margin-bottom: 12px;
+}
+
+.popular-food p {
+    font-size: 16px;
+    color: #777777;
+    margin-bottom: 35px;
+}
+
+/* ===== FOOD CARD GRID ===== */
+
+ .food-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    align-items: stretch;
+} 
+
+/* ===== RESPONSIVE DESIGN ===== */
+
+ @media (max-width: 1000px) {
+    .food-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .popular-food {
+        padding: 50px 5%;
+    }
+}
+
+@media (max-width: 600px) {
+    .food-container {
+        grid-template-columns: 1fr;
+    }
+
+    .popular-food h2 {
+        font-size: 27px; 
+     }
+
+    .popular-food {
+        padding: 40px 6%;
+    }
+} 
+
+/* ===== GENERAL BUTTON STYLING ===== */
+
+button {
+    font-family: inherit;
+    transition: all 0.3s ease;
+} 
+
+/* ===== IMAGE STYLING ===== */
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* ===== SELECTION COLOR ===== */
+
+::selection {
+    background-color: #f47b20;
+    color: white;
+} 
+
+
+
+
+
+
+
+
+
+
+
+
+/* Task2 */
+
+/* Trending Section  moive cards*/
+
+/* .trending-section {
+  background-color: black;
+  padding: 40px 5%;
   color: white;
 }
 
-.App-link {
-  color: #61dafb;
+.trending-section h2 {
+  font-size: 28px;
+  margin-bottom: 30px;
+  text-align: center;
+  font-family: 'Courier New', Courier, monospace;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* Movie Container - 4 Cards Per Row */
+
+/* .movie-wrapper {
+  width: 100%;
 }
+
+.movie-container {
+  display: grid;
+  grid-template-columns: repeat(4, 180px);
+  gap: 30px;
+  justify-content: center;
+} */
+
+/* Movie Card */
+
+/* .movie-card {
+  position: relative;
+  width: 180px;
+  height: 255px;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+.movie-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 9px;
+} */
+
+/* Hover Effect */
+
+/* .movie-card:hover {
+  transform: scale(1.05);
+} */
+
+/* Movie Ranking Number */
+
+/* .movie-number {
+  position: absolute;
+  left: -17px;
+  bottom: 5px;
+  font-size: 100px;
+  font-weight: 900;
+  line-height: 0.9;
+  color: black;
+  -webkit-text-stroke: 2px white;
+  z-index: 2;
+  pointer-events: none;
+} */
+
+/* Next Button */
+
+/* .next-button {
+  display: none;
+} */
+
+/* Responsive Design - Tablets */
+
+/* @media (max-width: 850px) {
+  .movie-container {
+    grid-template-columns: repeat(2, 155px);
+    gap: 30px;
+  }
+
+  .movie-card {
+    width: 155px;
+    height: 220px;
+  }
+
+  .movie-number {
+    font-size: 85px;
+  }
+} */
+
+/* Responsive Design - Mobile */
+
+/* @media (max-width: 480px) {
+  .trending-section {
+    padding: 30px 4%;
+  }
+
+  .movie-container {
+    grid-template-columns: repeat(2, 140px);
+    gap: 20px;
+  }
+
+  .movie-card {
+    width: 140px;
+    height: 200px;
+  }
+
+  .movie-number {
+    font-size: 75px;
+  }
+} */ 

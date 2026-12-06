@@ -1,0 +1,75 @@
+
+.offers {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 60px 8%;
+    background-color: #fff0df;
+    margin: 40px 8%;
+    border-radius: 20px;
+}
+
+.offer-content {
+    flex: 1;
+}
+
+.offer-content h2 {
+    color: #f47b20;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.offer-content h1 {
+    color: #30251f;
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.offer-content p {
+    color: #666;
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.offer-code {
+    font-size: 17px;
+    margin-bottom: 20px;
+}
+
+.offer-code span {
+    color: #f47b20;
+    font-weight: bold;
+}
+
+.offer-btn {
+    background-color: #f47b20;
+    color: white;
+    border: none;
+    padding: 13px 28px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.offer-image {
+    flex: 1;
+}
+
+.offer-image img {
+    width: 100%;
+    border-radius: 15px;
+    object-fit: cover;
+}
+
+@media (max-width: 768px) {
+    .offers {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .offer-content h1 {
+        font-size: 32px;
+    }
+}

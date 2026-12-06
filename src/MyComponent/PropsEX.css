@@ -1,0 +1,79 @@
+/* moive cards */
+.movie-card {
+  position: relative;
+
+  flex: 0 0 180px;
+
+  width: 180px;
+  height: 255px;
+
+  transition: transform 0.3s ease;
+}
+
+.movie-card img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+
+  border-radius: 9px;
+}
+
+.movie-card:hover {
+  transform: scale(1.05);
+}
+
+.movie-number {
+  position: absolute;
+
+  left: -17px;
+  bottom: 5px;
+
+  font-size: 100px;
+  font-weight: 900;
+  line-height: 0.9;
+
+  color: black;
+
+  -webkit-text-stroke: 2px white;
+
+  z-index: 2;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+  .trending-section {
+    padding: 30px 4%;
+  }
+
+  .movie-container {
+    gap: 30px;
+  }
+
+  .movie-card {
+    flex: 0 0 155px;
+    width: 155px;
+    height: 220px;
+  }
+
+  .movie-number {
+    font-size: 85px;
+  }
+
+}
+
+@media (max-width: 480px) {
+
+  .movie-card {
+    flex: 0 0 140px;
+    width: 140px;
+    height: 200px;
+  }
+
+  .movie-number {
+    font-size: 75px;
+  }
+
+}
